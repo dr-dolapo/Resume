@@ -2,7 +2,7 @@
 
 **Senior Technical Product Manager (Agentic & API products)**
 
-dolapo.amusan@gmail.com | Remote working GMT+/-4 | [LinkedIn](https://www.linkedin.com/in/dolapoamusan/) | 
+dolapo@chrisamusan.com | Remote working GMT+/-4 | [LinkedIn](https://www.linkedin.com/in/dolapoamusan/) | 
 
 ---
 
@@ -10,7 +10,7 @@ I am the product guy who enjoys going from "We should probably build this" to "H
 
 I have done this full-time across financial technology startups ([Cowrywise](https://cowrywise.com)) and enterprise commerce unicorns ([commercetools](https://commercetools.com)). 
 
-Off the clock, I mentor and teach product managers on becoming AI Product managers at [ProductDive](https://productdive.com/ai-product-management-program/) and work a little too hard on improving my tennis 🎾 backhand.
+Off the clock, I mentor and teach product managers on becoming AI Product managers at [ProductDive](https://productdive.com/ai-product-management-program/) and work a little too hard on improving my tennis backhand.
 
 ---
 ## Selected Writing ✍🏻
